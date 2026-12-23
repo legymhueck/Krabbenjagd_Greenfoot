@@ -73,3 +73,9 @@ Es werden waehrend des Spiels Texte eingeblendet:
 - Hummer.java: Gegnerbewegung und Verlustbedingung
 - Wurm.java: Sammelobjekt
 - TextAnzeige.java: Darstellung von Texten als Actor
+
+## Lizenz
+
+Die originalen Java-Quelldateien von MicLeh sind unter MIT lizenziert
+(siehe [LICENSE-CODE](LICENSE-CODE)). Bilder, Sounds und Drittanbieter-Assets
+sind davon ausgeschlossen und behalten ihre jeweiligen Rechte.
